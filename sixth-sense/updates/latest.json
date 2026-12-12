@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev176",
-  "published": "2026-12-12T21:05:00+09:00",
-  "notes": "Dev176: fixes online updater verification metadata and cross-filesystem launcher replacement on Termux. The downloaded pending file is copied atomically via a temp file beside the launcher, then SHA-256 verified and the current Python process execs the new launcher. Includes Dev174 choice-click recovery and Dev172/173 fixes.",
+  "version": "1.21-dev177",
+  "published": "2026-12-12T21:20:00+09:00",
+  "notes": "Dev177: the inn-management window now lets the player directly perform the native hall operations: serving, cooking, bar counter, hall cleaning, and ledger work. Existing open/close, stock purchase, and room tidy actions remain. Native stamina/time/material/sales/reputation logic is reused unchanged. Includes the Dev176 updater fix.",
   "launcher": {
-    "sha256": "977ca623cfb8aae15bea79b5dc9a0e2dafb2920cb0b426486e18943ca101c6a1",
-    "size": 6194,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS176_ONLINE.py",
+    "sha256": "6aad91d7b5377fc5f8d8a4fa0ba83706a79553e4b3537ca4bf03e5c9745d3a61",
+    "size": 9233,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS177_ONLINE.py",
     "encoding": "raw"
   }
 }
