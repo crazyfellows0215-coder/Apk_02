@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev175",
-  "published": "2026-12-12T20:05:00+09:00",
-  "notes": "Dev175: Termux online updates now replace the verified launcher and restart the same Python process with os.execv instead of relying on a detached helper. Includes Dev174 choice click recovery and Dev172/173 fixes.",
+  "version": "1.21-dev176",
+  "published": "2026-12-12T21:05:00+09:00",
+  "notes": "Dev176: fixes online updater verification metadata and cross-filesystem launcher replacement on Termux. The downloaded pending file is copied atomically via a temp file beside the launcher, then SHA-256 verified and the current Python process execs the new launcher. Includes Dev174 choice-click recovery and Dev172/173 fixes.",
   "launcher": {
-    "sha256": "4e24c451d8162800ba9474a365a7d73523c7c40a95827bcb5666ad777c066fbd",
-    "size": 6634,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS175_ONLINE.py",
+    "sha256": "977ca623cfb8aae15bea79b5dc9a0e2dafb2920cb0b426486e18943ca101c6a1",
+    "size": 6194,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS176_ONLINE.py",
     "encoding": "raw"
   }
 }
