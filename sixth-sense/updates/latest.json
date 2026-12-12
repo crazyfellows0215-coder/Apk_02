@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev177",
-  "published": "2026-12-12T21:20:00+09:00",
-  "notes": "Dev177: the inn-management window now lets the player directly perform the native hall operations: serving, cooking, bar counter, hall cleaning, and ledger work. Existing open/close, stock purchase, and room tidy actions remain. Native stamina/time/material/sales/reputation logic is reused unchanged. Includes the Dev176 updater fix.",
+  "version": "1.21-dev178",
+  "published": "2026-12-12T22:00:33+09:00",
+  "notes": "Dev178 · VIP실 자동 예약 때 시간 진행이 멈추는 오류와 로잘린 미설치 시 야간 정산 오류를 수정했습니다. 뒷마당 목장 그림 설정을 고치고 여관 관리의 직접 서빙·요리·바·청소·장부 정리가 기존 직원·시설 관리와 함께 열리도록 수정했습니다. 기존 세이브를 그대로 사용하세요.",
   "launcher": {
-    "sha256": "6aad91d7b5377fc5f8d8a4fa0ba83706a79553e4b3537ca4bf03e5c9745d3a61",
-    "size": 9233,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS177_ONLINE.py",
+    "sha256": "1b7ee29db3102cf6177051a37f122ff48573a2bb65e14dbc6c060db19a9cb31c",
+    "size": 10958,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS178_ONLINE.py",
     "encoding": "raw"
   }
 }
