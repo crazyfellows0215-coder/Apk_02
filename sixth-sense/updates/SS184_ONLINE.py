@@ -8585,7 +8585,7 @@ def ss15_html(data,force_server=False,*,server_pregen=False,cache=None):
 # availability and execution-time validation share the same policy.
 SS184_SOURCE_CHANGES = [
     ('if(act.dog&&m.species!=="doggy")return"사냥개만";','',1,'dog-only action gate'),
-    ('if(act.sp&&!act.sp.includes(m.species))return\`\${act.sp.map(z=>SSP_BYF_LOG[z]||z).join("·")}만 되는 자세\`;','',1,'species pose gate'),
+    ('if(act.sp&&!act.sp.includes(m.species))return`${act.sp.map(z=>SSP_BYF_LOG[z]||z).join("·")}만 되는 자세`;','',1,'species pose gate'),
     ('if(SSP_byfRule(e,h)==="byf_no")return"「축사엔 가지 마」라고 당부해 둠";','',1,'keeper no-barn policy'),
     ('if(act.sex&&SSP_byfRule(e,h)==="byf_clean")return"「치우기만」 당부해 둠";','',1,'keeper clean-only policy'),
     ('if(act.tier==="breed"&&!(m.primed&&m.primed[h]))return"먼저 「음부 핥게 하기」를 한 번";','',1,'sequence/primed gate'),
