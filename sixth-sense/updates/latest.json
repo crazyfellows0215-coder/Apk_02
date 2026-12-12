@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev182",
-  "published": "2026-12-13T07:10:00+09:00",
-  "notes": "Dev182 · 축사/가축 메뉴의 비수치 진행 잠금을 해제했습니다. 길들임·익숙함·친밀도 등 숫자 요구와 실제 실행 불가 상태는 유지합니다. '먼저 음부 핥게 하기', 하루 1회, 산책 관계 단계·시간대 제한은 제거했습니다. Dev181 외형/관찰 위치 수정은 유지합니다.",
+  "version": "1.21-dev183",
+  "published": "2026-12-13T07:25:00+09:00",
+  "notes": "Dev183 · 축사/가축 메뉴 잠금을 더 넓게 해제했습니다. 길들임·익숙함·친밀도 같은 숫자 요구는 유지하지만, 치우기만/축사엔 가지 마 당부, 사냥개만, 특정 종만 되는 자세, 선행 행동, 하루 1회, 관계 단계·시간대 제한은 수동 행동에서 더 이상 막지 않습니다. 실제 작업 진행 중·대상 부재·식재료 없음·성체 아님·가축/캐릭터가 너무 지침·출산 당일 같은 실행 안전조건은 유지합니다.",
   "launcher": {
-    "sha256": "e7147e9916b433e68013a33d684dfe79d6983a95153da81583bbe777db82b072",
-    "size": 1297882,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS182_ONLINE.py",
+    "sha256": "751031c9b8fb4576e30f993b8dad96f2057d1a1e4c6c219ff7549acf1f268f40",
+    "size": 1299964,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS183_ONLINE.py",
     "encoding": "raw"
   }
 }
