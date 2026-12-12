@@ -5,8 +5,8 @@
   "published": "2026-12-12T19:50:00+09:00",
   "notes": "Dev174: visible active choices that are blocked by stale transparent overlays recover their click; legitimately disabled choices show their lock reason. Includes Dev173/Dev172 fixes.",
   "launcher": {
-    "sha256": "4e5d01c5b254d0a63ba563d59676df5c1be5c35fe607b5e532440b8b1c91c1fb",
-    "size": 5024,
+    "sha256": "e5c08262d4c02299f3c900248f6a032c545e3dddb40588b1dc297015619ccb2f",
+    "size": 4930,
     "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS174_ONLINE.py",
     "encoding": "raw"
   }
