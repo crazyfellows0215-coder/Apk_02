@@ -1,74 +1,8 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev172",
-  "published": "2026-12-12T17:45:00+09:00",
-  "notes": "자동 씬의 필수 선택지가 우측 스크롤 패널 밖에 숨어 진행이 막히는 문제를 수정했습니다. 필수 scene.choices가 생기면 최상위 중앙 선택창으로 표시하고 기존 Sce 처리기로 이어집니다.",
-  "launcher": {
-    "encoding": "base64-chunks",
-    "size": 2555659,
-    "sha256": "f749dc94a414091c12da9550b97ba16b075478e645343b4bc1b7b2aa64dde04b",
-    "chunks": [
-      {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev172/part-01.b64",
-        "sha256": "7b30a261e6e91c408976084330656a53e449ba57e92fafe8463879a457eb3295",
-        "size": 220000
-      },
-      {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev172/part-02.b64",
-        "sha256": "93488339fe4e3a4f619b96745ebcd42b0c7e02f5efbd5c4c009b1f423aa58368",
-        "size": 220000
-      },
-      {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev172/part-03.b64",
-        "sha256": "359b5de6a1b1adbb3fd2bb5722dc939be611a367261babfc1c8453410b7f3b62",
-        "size": 220000
-      },
-      {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev172/part-04.b64",
-        "sha256": "a193dccd6680bec462d1d01647d9ac4e3fcf6ddd9663b0fa813a082d7b5879fe",
-        "size": 220000
-      },
-      {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev172/part-05.b64",
-        "sha256": "6accc78dd8712600dbad2fa3b32646245421bf3ff01d63d79d0edcc78632f45a",
-        "size": 220000
-      },
-      {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev172/part-06.b64",
-        "sha256": "9604b855d79da26ec107bd7fd18b582e67b6908368c9871a64e1809b5e557417",
-        "size": 220000
-      },
-      {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev172/part-07.b64",
-        "sha256": "851abe289e0a50ed179391f22b250ffb4705ba647d50d44e1d1df5cc081d55bb",
-        "size": 220000
-      },
-      {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev172/part-08.b64",
-        "sha256": "532941b5b3bb261639118bfd2e1f46585ae0f1adacc665c139d134d3651c94c0",
-        "size": 220000
-      },
-      {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev172/part-09.b64",
-        "sha256": "e21d0f1ac71bb0dfb47ee3e0db2a1b287fe4632f0ee1b9b13493ea4f2c1b3152",
-        "size": 220000
-      },
-      {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev172/part-10.b64",
-        "sha256": "ffda0c10f0bf0d1c3acd3997b0fd7927bbf9b12403478ad58f510982130a2d2d",
-        "size": 220000
-      },
-      {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev172/part-11.b64",
-        "sha256": "c3d09e1a9ae31e38c5d469179444252a0b4e528c3726b72a7acf1fc740a1bf55",
-        "size": 220000
-      },
-      {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev172/part-12.b64",
-        "sha256": "b949ac7df2f27e951eaffa11da5d75f413cbe503935e5588949e3cc7202e8a03",
-        "size": 135659
-      }
-    ]
-  }
+  "version": "1.21-dev173",
+  "published": "2026-12-12T17:50:00+09:00",
+  "notes": "Dev173 bootstrap fix: integrated HTML may contain multiple </body> occurrences. The updater UI is now injected before the final document closing tag. Includes the Dev172 central mandatory scene-choice overlay.",
+  "launcher": null
 }
