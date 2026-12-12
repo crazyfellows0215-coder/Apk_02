@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev179",
-  "published": "2026-12-12T22:36:49+09:00",
-  "notes": "Dev179 · 이번에는 게임을 일시정지하고 수동 저장이 끝난 뒤 적용해 주세요. 기존 게임 폴더와 세이브를 그대로 사용합니다.\n기본판과 로잘린판에 차분 패치와 캐시를 적용했습니다. 설치 후에는 이전 통합 런처가 없어도 실행됩니다.\nDev179에서 다음 버전으로 업데이트할 때부터 자동 일시정지, 서버 저장 확인, 5단계 진행 표시와 실행 실패 시 이전 버전 자동 복구를 지원합니다.",
+  "version": "1.21-dev180",
+  "published": "2026-12-12T23:17:51+09:00",
+  "notes": "Dev180 · 휴대폰에서도 마을 선택창과 장면 버튼이 화면 안에 표시됩니다. 비용과 선택 조건을 누르는 순간 다시 확인하며, 겹친 창이나 지난 선택이 다른 사건에 적용되는 문제를 고쳤습니다.\n밤 산책에서 3층 숙소의 배정과 현재 위치에 따라 인물을 선택할 수 있습니다. 원정 날짜가 바뀐 저장을 불러올 때 화면이 멈추는 문제를 고치고, 진행할 수 없는 이전 사건에 복구 메뉴를 추가했습니다.\n기존 세이브를 그대로 사용하세요. Dev178 이하에서는 먼저 일시정지하고 수동 저장을 완료한 뒤 적용해 주세요.",
   "launcher": {
-    "sha256": "c705e1844e8daef4ba5fd02d45f4df562cfbdbd060be83c1153ecef39242af58",
-    "size": 1284449,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS179_ONLINE.py",
+    "sha256": "bdec06729074257102267a587454992595c25047692092964838943060709b4a",
+    "size": 1291345,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS180_ONLINE.py",
     "encoding": "raw"
   }
 }
