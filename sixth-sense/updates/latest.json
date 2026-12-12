@@ -1,8 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev173",
-  "published": "2026-12-12T17:50:00+09:00",
-  "notes": "Dev173 bootstrap fix: integrated HTML may contain multiple </body> occurrences. The updater UI is now injected before the final document closing tag. Includes the Dev172 central mandatory scene-choice overlay.",
-  "launcher": null
+  "version": "1.21-dev174",
+  "published": "2026-12-12T19:50:00+09:00",
+  "notes": "Dev174: visible active choices that are blocked by stale transparent overlays recover their click; legitimately disabled choices show their lock reason. Includes Dev173/Dev172 fixes.",
+  "launcher": {
+    "sha256": "4e5d01c5b254d0a63ba563d59676df5c1be5c35fe607b5e532440b8b1c91c1fb",
+    "size": 5024,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS174_ONLINE.py",
+    "encoding": "raw"
+  }
 }
