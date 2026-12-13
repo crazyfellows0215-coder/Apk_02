@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev191",
-  "published": "2026-12-13T22:31:51+09:00",
-  "notes": "Dev191 · 미니맵 아래와 축사에 「손님 축사 보내기」를 추가했습니다. 홀의 손님과 축사를 고르고 구경·청소·먹이 주기를 맡길 수 있습니다. 예상 변화량과 복귀 시각을 미리 확인하고 도중에 불러올 수 있습니다. 진행 중인 일정은 저장되며 숙박과 접객 예약은 유지됩니다.",
+  "version": "1.21-dev192",
+  "published": "2026-12-13T22:42:24+09:00",
+  "notes": "Dev192 · 축사에 간 손님이 밤에 객실 일정에 중복 배정되는 문제를 고쳤습니다. 방문 중인 가축은 여관 축사 판매 확인창에서도 보호되며, 자동 돌봄은 다른 축사를 고릅니다. 판매·먹이 버튼에 잠금 사유를 표시하고 중도 취소 후 복귀 기록을 구분했습니다.",
   "launcher": {
-    "sha256": "19e54e41a9aaf12e99e0cba1f3911c512b6338595dcff654d55c0a130738e9c2",
-    "size": 2791699,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS191_ONLINE.py",
+    "sha256": "52042cecdadcc886a63b6a29e2709dbffaae691af1f7b4c86c9bb3922d6620a3",
+    "size": 2796439,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS192_ONLINE.py",
     "encoding": "raw"
   }
 }
