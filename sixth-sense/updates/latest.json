@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev189",
-  "published": "2026-12-13T21:32:37+09:00",
-  "notes": "Dev189 · 신규 NPC에게 기존 히로인과 같은 임신·출산 시스템을 적용합니다. 기존 세이브의 누락된 주기를 채우고 임신·출산 창, 고백과 출산 선택지, 수유·육아, 원정과 근무에 연동합니다. 기존 임신과 출산 기록은 유지됩니다.",
+  "version": "1.21-dev190",
+  "published": "2026-12-13T22:05:00+09:00",
+  "notes": "Dev190 · 초상화 제목줄에 자궁 상태 버튼을 추가했습니다. 현재 인물에게 출산 예정일이 있으면 출산일만, 그렇지 않으면 배란일만 표시합니다. 누르면 해당 인물의 임신·출산 정보창이 바로 열립니다. 기존 주기와 저장 기록은 유지됩니다.",
   "launcher": {
-    "sha256": "c5e5929a189cd9c30b01160f45a3a475ac77096c9cd16d9741450df67ee143b3",
-    "size": 2767064,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS189_ONLINE.py",
+    "sha256": "1425e4c8682bdbcbcb22b2cdd1451f1c5e3e97f4ab6a8aada513b861961b3dcc",
+    "size": 2775272,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS190_ONLINE.py",
     "encoding": "raw"
   }
 }
