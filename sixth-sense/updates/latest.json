@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev185",
-  "published": "2026-12-13T09:30:00+09:00",
-  "notes": "Dev185 · 공식 1~639 패치를 모바일 통합 런타임에 재베이스했습니다. 공식 축사 선택/신규 가축/산책/교미 이미지/핥기 절정/단면도/젖 물리기/가축 들이대기 수정을 반영하고, Dev184의 하루 1회·선행 행동·치우기만/축사 출입 금지·종족/자세 전용 잠금 해제를 유지합니다. 길들임·익숙함·친밀도와 작업 충돌·성체·기력·피로·출산 등 실제 안전 조건은 유지합니다. 사용자 정의 가축에도 새 mid(달아오름), 젖 물리기, 들이대기 이미지 경로를 연결했습니다.",
+  "version": "1.21-dev186",
+  "published": "2026-12-13T11:47:55+09:00",
+  "notes": "Dev186 · 온라인 업데이트 창의 SS15_token 오류를 수정했습니다. 업데이트 확인, 적용 전 저장, 재시작 후 저장 시점 확인과 실패 시 복귀를 복구했습니다.",
   "launcher": {
-    "sha256": "6260915bc223970042c84eac71e8c70e436763e0b1dc46f73db52a44b03a1cd2",
-    "size": 2724483,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS185_ONLINE.py",
+    "sha256": "cc05367419883bace46d1addefb318c8ac17bfc8417f71d6d6f2288f8e4a9abc",
+    "size": 2738254,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS186_ONLINE.py",
     "encoding": "raw"
   }
 }
