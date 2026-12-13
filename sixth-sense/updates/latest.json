@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev186",
-  "published": "2026-12-13T11:47:55+09:00",
-  "notes": "Dev186 · 온라인 업데이트 창의 SS15_token 오류를 수정했습니다. 업데이트 확인, 적용 전 저장, 재시작 후 저장 시점 확인과 실패 시 복귀를 복구했습니다.",
+  "version": "1.21-dev187",
+  "published": "2026-12-13T14:17:42+09:00",
+  "notes": "Dev187 · 특수 이벤트 중에도 가운데에서 인물 목록과 관계 수치, 오늘 상태를 확인할 수 있습니다. 세로형과 2×2 전환을 유지하고, 다른 인물의 정보를 봐도 오른쪽 이벤트 대상과 선택지는 바뀌지 않습니다.",
   "launcher": {
-    "sha256": "cc05367419883bace46d1addefb318c8ac17bfc8417f71d6d6f2288f8e4a9abc",
-    "size": 2738254,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS186_ONLINE.py",
+    "sha256": "ddb35943c4b1f282f4edb14bfb92bac05fc63b2246bbb168173c8eb7be8429ad",
+    "size": 2743930,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS187_ONLINE.py",
     "encoding": "raw"
   }
 }
