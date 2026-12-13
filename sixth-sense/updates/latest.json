@@ -5,8 +5,8 @@
   "published": "2026-12-13T09:30:00+09:00",
   "notes": "Dev185 · 공식 1~639 패치를 모바일 통합 런타임에 재베이스했습니다. 공식 축사 선택/신규 가축/산책/교미 이미지/핥기 절정/단면도/젖 물리기/가축 들이대기 수정을 반영하고, Dev184의 하루 1회·선행 행동·치우기만/축사 출입 금지·종족/자세 전용 잠금 해제를 유지합니다. 길들임·익숙함·친밀도와 작업 충돌·성체·기력·피로·출산 등 실제 안전 조건은 유지합니다. 사용자 정의 가축에도 새 mid(달아오름), 젖 물리기, 들이대기 이미지 경로를 연결했습니다.",
   "launcher": {
-    "sha256": "e3ffe53a6125048f215b174e9e782f4bd2dc0befc261a9eefebabbc16b6d6b75",
-    "size": 2724482,
+    "sha256": "6260915bc223970042c84eac71e8c70e436763e0b1dc46f73db52a44b03a1cd2",
+    "size": 2724483,
     "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS185_ONLINE.py",
     "encoding": "raw"
   }
