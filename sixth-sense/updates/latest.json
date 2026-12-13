@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev188",
-  "published": "2026-12-13T17:38:21+09:00",
-  "notes": "Dev188 · 축사 작업과 산책 선택지 아래에 예상 수치 변화를 표시합니다. 현재 친밀, 길들임, 청결과 하루 한도를 반영하고 조건부 보상과 피로를 구분합니다. 기존 보상과 저장 방식은 유지합니다.",
+  "version": "1.21-dev189",
+  "published": "2026-12-13T21:32:37+09:00",
+  "notes": "Dev189 · 신규 NPC에게 기존 히로인과 같은 임신·출산 시스템을 적용합니다. 기존 세이브의 누락된 주기를 채우고 임신·출산 창, 고백과 출산 선택지, 수유·육아, 원정과 근무에 연동합니다. 기존 임신과 출산 기록은 유지됩니다.",
   "launcher": {
-    "sha256": "b227e1946acf1c01ce1cc576872a401423712188a9a7a0df834e65adb4754f75",
-    "size": 2755228,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS188_ONLINE.py",
+    "sha256": "c5e5929a189cd9c30b01160f45a3a475ac77096c9cd16d9741450df67ee143b3",
+    "size": 2767064,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS189_ONLINE.py",
     "encoding": "raw"
   }
 }
