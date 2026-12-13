@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev184",
-  "published": "2026-12-13T08:55:00+09:00",
-  "notes": "Dev184 · 축사 잠금 해제를 후처리 방식에서 런타임 소스 직접 수정 방식으로 교체했습니다. 하루 1회, 선행 행동, 치우기만/축사 출입 금지 당부, 종족·자세 전용 제한과 수동 산책의 관계·시간대 제한을 UI와 실행 판정에서 함께 제거합니다. 길들임·익숙함·친밀도 같은 숫자 요구와 작업 충돌, 대상 부재, 식재료/성체/기력/피로/출산 당일 등 실제 실행 불가 조건은 유지합니다.",
+  "version": "1.21-dev185",
+  "published": "2026-12-13T09:30:00+09:00",
+  "notes": "Dev185 · 공식 1~639 패치를 모바일 통합 런타임에 재베이스했습니다. 공식 축사 선택/신규 가축/산책/교미 이미지/핥기 절정/단면도/젖 물리기/가축 들이대기 수정을 반영하고, Dev184의 하루 1회·선행 행동·치우기만/축사 출입 금지·종족/자세 전용 잠금 해제를 유지합니다. 길들임·익숙함·친밀도와 작업 충돌·성체·기력·피로·출산 등 실제 안전 조건은 유지합니다. 사용자 정의 가축에도 새 mid(달아오름), 젖 물리기, 들이대기 이미지 경로를 연결했습니다.",
   "launcher": {
-    "sha256": "a9d0c6a856ec5cff2ae8369f45b8ff7e1f56f6ccdb46658a604a437ea48e2f60",
-    "size": 1302802,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS184_ONLINE.py",
+    "sha256": "e3ffe53a6125048f215b174e9e782f4bd2dc0befc261a9eefebabbc16b6d6b75",
+    "size": 2724482,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS185_ONLINE.py",
     "encoding": "raw"
   }
 }
