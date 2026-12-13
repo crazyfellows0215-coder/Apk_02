@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev190",
-  "published": "2026-12-13T22:05:00+09:00",
-  "notes": "Dev190 · 초상화 제목줄에 자궁 상태 버튼을 추가했습니다. 현재 인물에게 출산 예정일이 있으면 출산일만, 그렇지 않으면 배란일만 표시합니다. 누르면 해당 인물의 임신·출산 정보창이 바로 열립니다. 기존 주기와 저장 기록은 유지됩니다.",
+  "version": "1.21-dev191",
+  "published": "2026-12-13T22:31:51+09:00",
+  "notes": "Dev191 · 미니맵 아래와 축사에 「손님 축사 보내기」를 추가했습니다. 홀의 손님과 축사를 고르고 구경·청소·먹이 주기를 맡길 수 있습니다. 예상 변화량과 복귀 시각을 미리 확인하고 도중에 불러올 수 있습니다. 진행 중인 일정은 저장되며 숙박과 접객 예약은 유지됩니다.",
   "launcher": {
-    "sha256": "1425e4c8682bdbcbcb22b2cdd1451f1c5e3e97f4ab6a8aada513b861961b3dcc",
-    "size": 2775272,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS190_ONLINE.py",
+    "sha256": "19e54e41a9aaf12e99e0cba1f3911c512b6338595dcff654d55c0a130738e9c2",
+    "size": 2791699,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS191_ONLINE.py",
     "encoding": "raw"
   }
 }
