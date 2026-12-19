@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev202",
-  "published": "2026-12-19T21:00:46+09:00",
-  "notes": "Dev202 · 미니맵 아래에 홀 지도, 손님 편집, 단체 대관을 추가했습니다. 테이블별 직접 주문·서빙과 자동 결제 중복 방지, 단골별 직업·성격·방문 목적·지갑 배율 설정, 5인 일행의 VIP 접객실·비밀 살롱 대관과 추가 요청·재방문을 지원합니다.",
+  "version": "1.21-dev203",
+  "published": "2026-12-19T21:22:17+09:00",
+  "notes": "Dev203 · 나쁜 손님 사건과 설정을 추가했습니다. 미니맵 아래 나쁜 손님에서 응대 인물을 고르고 약물 4종과 장비, 장소 이동을 사용할 수 있습니다. 별도 모드 없이 수면약과 잠입형이 작동합니다. 뒷방 유도, 문 잠금과 구조, 술게임 4종, 5인 단체 대관 사건과 저장·불러오기를 지원합니다.",
   "launcher": {
-    "sha256": "ea59cc5b0d076b071adb385f5dede0b89d2112e2b3a94884ab9f42308b06516c",
-    "size": 2973705,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS202_ONLINE.py",
+    "sha256": "00fef2d7739d37d184eaea974efde5737cf109892ad0767138efd07333d2883d",
+    "size": 3792587,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS203_ONLINE.py",
     "encoding": "raw"
   }
 }
