@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev196",
-  "published": "2026-12-19T17:20:25+09:00",
-  "notes": "Dev196 · 지하 별실 하단에 계속 (1분)과 그대로 (1분)를 추가했습니다. 기존 캐릭터별 신음과 강도·음량 설정을 동작에 맞춰 재생합니다. 대기하거나 별실을 나가면 해당 소리가 멈춥니다. 기존 기다려 명령은 3분 그대로 유지됩니다.",
+  "version": "1.21-dev197",
+  "published": "2026-12-19T17:38:41+09:00",
+  "notes": "Dev197 · 폰에서 Download/Overtime/소리모음을 자동 연결합니다. 옵션 → 소리 → 폰 소리모음에서 캐릭터별 음성 선택·들어보기·다시 찾기를 지원합니다. 지하 별실 계속 (1분)과 기존 장면에 강도별 음성 및 효과음을 적용합니다. 음소거와 직접 고친 프리셋을 유지하며 폴더가 없으면 기본 소리를 사용합니다.",
   "launcher": {
-    "sha256": "a111b8c1e90dc34dc9ea2ac79309ad4927bd5513db1096683fee75310cd7f01d",
-    "size": 2833739,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS196_ONLINE.py",
+    "sha256": "7ac0efa5e28d1f9f6194f4e9f487fe8d68981046877c5e6d8cd1fd53b34b3b86",
+    "size": 2872280,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS197_ONLINE.py",
     "encoding": "raw"
   }
 }
