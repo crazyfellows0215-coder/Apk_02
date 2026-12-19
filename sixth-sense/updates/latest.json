@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev206",
-  "published": "2026-12-19T22:22:58+09:00",
-  "notes": "Dev206 · 마을 인연과 지도. 마을 6명과 은빛 호숫가 4명을 근무지에서 만나세요. 대화와 관계 사건, 여관 방문, 아침 방문과 편지, 반응 인물과 난이도 설정을 추가했습니다. 호숫가 지도는 잡화점에서 살 수 있습니다.",
+  "version": "1.21-dev207",
+  "published": "2026-12-19T22:53:02+09:00",
+  "notes": "Dev207 · 여관 운영. 전당포에서 물건을 감정·흥정하고 경매와 장식품 배치를 이용하세요. 마을회관 공연에 홍보·호객과 입장료 정산을 추가했습니다. 지갑·결산에서 개인 현금, 미지급 급여, 운영금과 영수증을 확인하세요.",
   "launcher": {
-    "sha256": "968754e0ed7909ed272443126b150c180d76899690f852f493d5fcaf12888bb8",
-    "size": 7589792,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS206_ONLINE.py",
+    "sha256": "a73d71e57434f1a2d9c68189f013e5972f8c80ab61cb235980fc2bb7166139cd",
+    "size": 7834107,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS207_ONLINE.py",
     "encoding": "raw"
   }
 }
