@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev193",
-  "published": "2026-12-19T16:31:36+09:00",
-  "notes": "Dev193 · 다른 인물의 장면이나 선택지가 진행 중이어도 일정이 없는 홀 손님을 축사에 보낼 수 있습니다. 선택한 손님이나 축사에 일정이 겹치면 해당 사유를 표시합니다. 기존 세이브와 장면 프롬프트 저장 범위는 유지됩니다.",
+  "version": "1.21-dev194",
+  "published": "2026-12-19T16:51:29+09:00",
+  "notes": "Dev194 · 축사 장면의 최종 프롬프트에서 이 캐릭터만, 같은 축사 장면 전체, 같은 가축 종류 전체 중 저장 범위를 선택할 수 있습니다. 공통 편집은 바꾼 태그와 문장만 현재 세이브에 저장합니다. 개별 덮어쓰기가 우선하며 각 범위를 따로 초기화할 수 있습니다.",
   "launcher": {
-    "sha256": "f14beea1cde277e93347534d827d562cb38a413ec7415e6cf156b78e5e19f7fe",
-    "size": 2798026,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS193_ONLINE.py",
+    "sha256": "081fc08dadad4c13f644dca7f164b405d554c089ce257a4af24c0c4230a869b4",
+    "size": 2820741,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS194_ONLINE.py",
     "encoding": "raw"
   }
 }
