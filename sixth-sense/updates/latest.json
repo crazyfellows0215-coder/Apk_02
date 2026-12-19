@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev194",
-  "published": "2026-12-19T16:51:29+09:00",
-  "notes": "Dev194 · 축사 장면의 최종 프롬프트에서 이 캐릭터만, 같은 축사 장면 전체, 같은 가축 종류 전체 중 저장 범위를 선택할 수 있습니다. 공통 편집은 바꾼 태그와 문장만 현재 세이브에 저장합니다. 개별 덮어쓰기가 우선하며 각 범위를 따로 초기화할 수 있습니다.",
+  "version": "1.21-dev195",
+  "published": "2026-12-19T17:08:25+09:00",
+  "notes": "Dev195 · 축사에서 개별 덮어쓰기를 저장하거나 해제한 뒤 공통 설정을 바꾸면 이전 그림이 다시 보이던 오류를 수정했습니다. 개별 덮어쓰기가 유지되는 동안에는 공통 설정을 바꿔도 그 캐릭터의 그림을 그대로 사용합니다.",
   "launcher": {
-    "sha256": "081fc08dadad4c13f644dca7f164b405d554c089ce257a4af24c0c4230a869b4",
-    "size": 2820741,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS194_ONLINE.py",
+    "sha256": "f23902ce36255c7532bc9fe76f9f56aa87231c170889d6dd80c935e55869e9d9",
+    "size": 2823252,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS195_ONLINE.py",
     "encoding": "raw"
   }
 }
