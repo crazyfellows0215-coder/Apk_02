@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev195",
-  "published": "2026-12-19T17:08:25+09:00",
-  "notes": "Dev195 · 축사에서 개별 덮어쓰기를 저장하거나 해제한 뒤 공통 설정을 바꾸면 이전 그림이 다시 보이던 오류를 수정했습니다. 개별 덮어쓰기가 유지되는 동안에는 공통 설정을 바꿔도 그 캐릭터의 그림을 그대로 사용합니다.",
+  "version": "1.21-dev196",
+  "published": "2026-12-19T17:20:25+09:00",
+  "notes": "Dev196 · 지하 별실 하단에 계속 (1분)과 그대로 (1분)를 추가했습니다. 기존 캐릭터별 신음과 강도·음량 설정을 동작에 맞춰 재생합니다. 대기하거나 별실을 나가면 해당 소리가 멈춥니다. 기존 기다려 명령은 3분 그대로 유지됩니다.",
   "launcher": {
-    "sha256": "f23902ce36255c7532bc9fe76f9f56aa87231c170889d6dd80c935e55869e9d9",
-    "size": 2823252,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS195_ONLINE.py",
+    "sha256": "a111b8c1e90dc34dc9ea2ac79309ad4927bd5513db1096683fee75310cd7f01d",
+    "size": 2833739,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS196_ONLINE.py",
     "encoding": "raw"
   }
 }
