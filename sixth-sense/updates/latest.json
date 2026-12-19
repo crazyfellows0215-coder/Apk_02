@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev192",
-  "published": "2026-12-13T22:42:24+09:00",
-  "notes": "Dev192 · 축사에 간 손님이 밤에 객실 일정에 중복 배정되는 문제를 고쳤습니다. 방문 중인 가축은 여관 축사 판매 확인창에서도 보호되며, 자동 돌봄은 다른 축사를 고릅니다. 판매·먹이 버튼에 잠금 사유를 표시하고 중도 취소 후 복귀 기록을 구분했습니다.",
+  "version": "1.21-dev193",
+  "published": "2026-12-19T16:31:36+09:00",
+  "notes": "Dev193 · 다른 인물의 장면이나 선택지가 진행 중이어도 일정이 없는 홀 손님을 축사에 보낼 수 있습니다. 선택한 손님이나 축사에 일정이 겹치면 해당 사유를 표시합니다. 기존 세이브와 장면 프롬프트 저장 범위는 유지됩니다.",
   "launcher": {
-    "sha256": "52042cecdadcc886a63b6a29e2709dbffaae691af1f7b4c86c9bb3922d6620a3",
-    "size": 2796439,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS192_ONLINE.py",
+    "sha256": "f14beea1cde277e93347534d827d562cb38a413ec7415e6cf156b78e5e19f7fe",
+    "size": 2798026,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS193_ONLINE.py",
     "encoding": "raw"
   }
 }
