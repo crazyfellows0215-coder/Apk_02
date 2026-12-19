@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev200",
-  "published": "2026-12-19T19:13:56+09:00",
-  "notes": "Dev200 · 장면 진행이나 지하 별실 계속(1분)을 눌렀을 때 이야기와 초상화에서 같은 그림이 두 번 생성되는 문제를 고쳤습니다. 한 번에 여러 컷이 생기면 마지막 컷만 자동 생성하며 중간 컷은 장면 보기에서 열 수 있습니다. 대기열 중복 표시와 생성 중 다시 그리기 중복 요청도 방지합니다.",
+  "version": "1.21-dev201",
+  "published": "2026-12-19T19:25:51+09:00",
+  "notes": "Dev201 · 이미지 서버가 공통 편집용 원본을 보내지 않아도 같은 축사 장면 전체와 같은 가축 종류 전체를 편집할 수 있습니다. 호환 모드에서는 게임이 변경한 태그를 반영해 전송합니다. 기존 개별 덮어쓰기는 유지됩니다.",
   "launcher": {
-    "sha256": "4e9e5e19276e7bac5eb4850bb41c6a6327bec7cef76e7d2f255a145b2e8a4855",
-    "size": 2921795,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS200_ONLINE.py",
+    "sha256": "ccbd89b58d86f3caea67df320af14e19019c15c61b80e2a53021ed02bbc11bf6",
+    "size": 2926972,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS201_ONLINE.py",
     "encoding": "raw"
   }
 }
