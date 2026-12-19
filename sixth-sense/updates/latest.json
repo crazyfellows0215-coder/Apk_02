@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev201",
-  "published": "2026-12-19T19:25:51+09:00",
-  "notes": "Dev201 · 이미지 서버가 공통 편집용 원본을 보내지 않아도 같은 축사 장면 전체와 같은 가축 종류 전체를 편집할 수 있습니다. 호환 모드에서는 게임이 변경한 태그를 반영해 전송합니다. 기존 개별 덮어쓰기는 유지됩니다.",
+  "version": "1.21-dev202",
+  "published": "2026-12-19T21:00:46+09:00",
+  "notes": "Dev202 · 미니맵 아래에 홀 지도, 손님 편집, 단체 대관을 추가했습니다. 테이블별 직접 주문·서빙과 자동 결제 중복 방지, 단골별 직업·성격·방문 목적·지갑 배율 설정, 5인 일행의 VIP 접객실·비밀 살롱 대관과 추가 요청·재방문을 지원합니다.",
   "launcher": {
-    "sha256": "ccbd89b58d86f3caea67df320af14e19019c15c61b80e2a53021ed02bbc11bf6",
-    "size": 2926972,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS201_ONLINE.py",
+    "sha256": "ea59cc5b0d076b071adb385f5dede0b89d2112e2b3a94884ab9f42308b06516c",
+    "size": 2973705,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS202_ONLINE.py",
     "encoding": "raw"
   }
 }
