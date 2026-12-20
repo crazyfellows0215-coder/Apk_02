@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev211",
-  "published": "2026-12-20T10:40:07+09:00",
-  "notes": "Dev211 · 미니맵이 작게 보이던 문제를 수정했습니다. 지도 아래 ‘여관 메뉴’에서 기존 15개 기능을, ‘범례’에서 지도 기호 설명을 열 수 있습니다. ‘손님 축사 보내기’는 그대로 바로 이용할 수 있습니다.",
+  "version": "1.21-dev212",
+  "published": "2026-12-20T11:25:55+09:00",
+  "notes": "Dev212 · 뒷방 술내기 대기창에 현재 장면 그림, 상대와 행동, 남은 시간과 사건 기록을 표시합니다. 엔딩과 대기가 겹칠 때 시간이 멈추는 문제도 수정했습니다.",
   "launcher": {
-    "sha256": "7ef7c44c150074b0f853c3307d97c9d00c9d172734005740cb3525a4592197b3",
-    "size": 13547582,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS211_ONLINE.py",
+    "sha256": "f67b5141b3e866426b31981fc33e88a7c87ca82bed53677a6849f5191e7a017b",
+    "size": 13565638,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS212_ONLINE.py",
     "encoding": "raw"
   }
 }
