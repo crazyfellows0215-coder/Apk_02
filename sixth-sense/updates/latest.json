@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev210",
-  "published": "2026-12-20T09:56:16+09:00",
-  "notes": "Dev210 · 그녀 패널에 1인·2인·4인 CCTV를 추가했습니다. 배치에서 인물을 고르고 이름을 눌러 선택하거나 그림을 눌러 확대하세요. 전체화면과 배치를 지원하고 화면 전환 시 기존 그림을 재사용합니다. 기존 독립 CCTV 모드가 활성화된 경우 해당 모드를 유지합니다.",
+  "version": "1.21-dev211",
+  "published": "2026-12-20T10:40:07+09:00",
+  "notes": "Dev211 · 미니맵이 작게 보이던 문제를 수정했습니다. 지도 아래 ‘여관 메뉴’에서 기존 15개 기능을, ‘범례’에서 지도 기호 설명을 열 수 있습니다. ‘손님 축사 보내기’는 그대로 바로 이용할 수 있습니다.",
   "launcher": {
-    "sha256": "5f542f634a2fb3bb32f3d4e80e6f4b5b490ccdf68bcca2c741ce67719f75ed6e",
-    "size": 13541098,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS210_ONLINE.py",
+    "sha256": "7ef7c44c150074b0f853c3307d97c9d00c9d172734005740cb3525a4592197b3",
+    "size": 13547582,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS211_ONLINE.py",
     "encoding": "raw"
   }
 }
