@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev212",
-  "published": "2026-12-20T11:25:55+09:00",
-  "notes": "Dev212 · 뒷방 술내기 대기창에 현재 장면 그림, 상대와 행동, 남은 시간과 사건 기록을 표시합니다. 엔딩과 대기가 겹칠 때 시간이 멈추는 문제도 수정했습니다.",
+  "version": "1.21-dev213",
+  "published": "2026-12-20T14:59:49+09:00",
+  "notes": "Dev213 · 마을 지도에 야간 산책과 홍등가 골목을 추가했습니다. 밤 8시부터 혼자 또는 동행과 산책할 수 있습니다. 골목 둘러보기에서 시간대별 사건 3종을 만날 수 있습니다.",
   "launcher": {
-    "sha256": "f67b5141b3e866426b31981fc33e88a7c87ca82bed53677a6849f5191e7a017b",
-    "size": 13565638,
-    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS212_ONLINE.py",
+    "sha256": "41530908707f8bf4d398bf525f018a91e30a27a553522f008adc05a3fe11e247",
+    "size": 13606976,
+    "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/SS213_ONLINE.py",
     "encoding": "raw"
   }
 }
