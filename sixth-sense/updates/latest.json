@@ -1,99 +1,103 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.21-dev223",
-  "published": "2026-12-21T08:15:14+09:00",
-  "notes": "Dev223 · 태그 검색에서 넣기·교체 후에도 창과 검색어, 페이지, 스크롤 위치를 유지합니다. 같은 칸에 태그나 조합을 연달아 넣고, 닫기로 편집창에 돌아가세요. 저장을 눌러야 게임에 적용됩니다.",
+  "version": "1.21-dev224",
+  "published": "2026-12-22T08:39:36+09:00",
+  "notes": "Dev224 · 이벤트 태그를 불러올 때 진행 단계와 참여자에 맞는 장면 기록을 찾습니다. 마을 활동과 공통 반응을 추가하고, 손님 요청·대화·부탁·나들이의 원문과 항목 분류를 수정했습니다. 편집 내용은 직접 저장할 때만 적용됩니다.",
   "launcher": {
-    "sha256": "95e87037aae9dd5c9a385113f3dd6c4e443cd3826756f8806807c142ffd76f88",
-    "size": 15141235,
+    "sha256": "2bb55781b0cff1c6d7dea6a1d94c790ab1b177972a22454ab7b853f3e43c2a3a",
+    "size": 15166180,
     "chunks": [
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-01.txt",
-        "sha256": "d049ffe7ae04b8d3d19b50c7a8a69c4a8004399ce3e270419416275b76bad985"
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-01.txt",
+        "sha256": "ea646f5c7ab81a11210056b63ed85da5244914b10cbf280bd952376d0e3ff4b9"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-02.txt",
-        "sha256": "e36c2d0f3f2c490e3407dd523cf43a18b693dbf0a7a10ba758a8cc977aa807f7"
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-02.txt",
+        "sha256": "ebbc0e7f9400656af73c856324abe1fc1b91f5a261bcfaf39da349e2ec4419b0"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-03.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-03.txt",
         "sha256": "2f31c16d61e20f9a11ec5be8416a489619f3d337936ff73ffc518248e8d89296"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-04.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-04.txt",
         "sha256": "0b8d64a32518d0d786862967a8247545837e157925a181795ef1a0da397ad085"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-05.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-05.txt",
         "sha256": "1f7321f8ba8dba3d305277f90157476b8d3ed56426865817dd074c17a1e50ff7"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-06.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-06.txt",
         "sha256": "624c516dc3d4d84c32c1a2a551c12854c236b9b4baa7c679e2523db4fe239975"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-07.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-07.txt",
         "sha256": "753e6fcf566041fa079cf00ef7fc902e2f55f8efa9a023c9578597cf76331538"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-08.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-08.txt",
         "sha256": "ee828334b7808c3c001d361e38f49389c1bfb952315d4afe199f560a065c5993"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-09.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-09.txt",
         "sha256": "afd8719538ca053efe5a9130ed6597564341d9fe761f9e167d67b55bb62e6978"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-10.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-10.txt",
         "sha256": "edc1a39188901794bbe1413fbea35ffb2cd3638546263eb9122b0f5d9fb3d208"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-11.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-11.txt",
         "sha256": "764b5e28b90d9b9b7f8a82683d61db7487dc80242aee3b26e87cf21d03f0abe3"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-12.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-12.txt",
         "sha256": "1f9f4897a6213cce7fc41d284ca7a15b45f47b3de1a233c15159448698e01f8a"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-13.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-13.txt",
         "sha256": "42fa530db8ced8cacf3270f7e0baf058e93fcd7ec44352d7dd501a3bc7388898"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-14.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-14.txt",
         "sha256": "72b5bceb52019bbd256337c5455046d0bff7e0ee048ca80fc890f53f4c98c2e3"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-15.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-15.txt",
         "sha256": "7810030ce8c59049452788e1222c9208085041719f41a6c833f8587fef657b8b"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-16.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-16.txt",
         "sha256": "452a1ae561b72a8b1d92e14424aa21d437faa67aed438f25d6c15736da94355a"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-17.txt",
-        "sha256": "a95b591b1ed3a1b10bf2d93895f1bae98486e16047e64ece088a99b8d9640f00"
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-17.txt",
+        "sha256": "fbbec811e8b99f5698f16334d5ff48d4813779f01e35868a97f4612a7e4c928f"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-18.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-18.txt",
+        "sha256": "f940d53367344bd57549c6bc826451711088aaac58e5cc5715562f963af1bdd5"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-19.txt",
         "sha256": "461588350100c9b6991356423dadc09d59eeb478f998a48a0d85174179b6c9d1"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-19.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-20.txt",
         "sha256": "e98d211217e944932bcd634ff1387513546522c666ab492311dc1cfa9f7e0325"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-20.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-21.txt",
         "sha256": "bd39a4693ad7206f07dba73c3df90e3ec416d2cc0cafeaa3af90f19df54e9c0d"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-21.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-22.txt",
         "sha256": "b4d0133d18c3c2f23b32635ec1de5070302d8f3ebde45751529a7d70337e8e09"
       },
       {
-        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev223/part-22.txt",
+        "url": "https://raw.githubusercontent.com/crazyfellows0215-coder/Apk_02/main/sixth-sense/updates/dev224/part-23.txt",
         "sha256": "c254d7a87b576e2e8c9cf4ad9ed7ea8e90dfe2ea511f5dfc2604829fc6ac8261"
       }
     ],
